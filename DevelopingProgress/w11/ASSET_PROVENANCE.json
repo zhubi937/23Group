@@ -1,0 +1,176 @@
+{
+  "activeInterface": "Native ArkUI planner interface, based on the user-provided layout reference xiaorichang_schedule_ui.html.",
+  "themeCount": 7,
+  "themeModes": [
+    "day",
+    "night"
+  ],
+  "motifs": [
+    {
+      "file": "entry/src/main/resources/base/media/motif_apricot.svg",
+      "sha256": "e2fa605296850c8fe669f3c539c2c6bac388282b0bb2773b5b7a7f771dfb1cf5",
+      "source": "Original project-authored line drawing; no external asset or copied code."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/motif_blue.svg",
+      "sha256": "dd24c01ca612f0c448e41dfd9da16183655853b3486d46d355df5824cc9c08c9",
+      "source": "Original project-authored line drawing; no external asset or copied code."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/motif_cream.svg",
+      "sha256": "14a6c4d95be7bab56710307c5e63cf5f2c91687dc5b6202bef18c151d10be889",
+      "source": "Original project-authored line drawing; no external asset or copied code."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/motif_matcha.svg",
+      "sha256": "a98e0e613b7405aa7082f1d6510f7fc55cfacce99958813e8ce478f4b3e70afd",
+      "source": "Original project-authored line drawing; no external asset or copied code."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/motif_purple.svg",
+      "sha256": "3ce6894ba5b94e713847aa2bf4e74bf2b59035d77cae881128b392f8972a1b3d",
+      "source": "Original project-authored line drawing; no external asset or copied code."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/motif_rose.svg",
+      "sha256": "639e0b987f23d6851354acfbec64d3185deaed99a97c8ef6e6fb7e90ed826847",
+      "source": "Original project-authored line drawing; no external asset or copied code."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/motif_silver.svg",
+      "sha256": "a9a5e292437785552e24acb50662ff9dc9683744689be1bae9fa906a81e1dc38",
+      "source": "Original project-authored line drawing; no external asset or copied code."
+    }
+  ],
+  "legacyBackgrounds": {
+    "active": false,
+    "description": "Kept for historical source compatibility, not rendered by the current main interface.",
+    "originalManifest": {
+      "day": {
+        "file": "paper_day.png",
+        "description": "Warm ivory rag paper, subtle fibers; low contrast fern/ginkgo botanical engravings at edges, center left blank.",
+        "sha256": "7e3b5c0586f0654fb9f0f9c290840b6e387593b88ee47f15080acc17072f6e99"
+      },
+      "night": {
+        "file": "paper_night.png",
+        "description": "Matching deep charcoal rag paper, faint warm gray botanical ink, nearly blank central region.",
+        "sha256": "49d051e53202973c0ca474d7ddd840dc9e8e033c6e02f39e927397806b9134e7"
+      },
+      "tool": "image_gen",
+      "use": "Original app background assets; SVG icons and companions are project-authored."
+    }
+  },
+  "w11LifestyleArt": [
+    {
+      "file": "entry/src/main/resources/base/media/pet_capybara.svg",
+      "sha256": "4004a777363babf4069dd7db933bd967241102fad80c5fe09152a8852a4bb0f9",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/pet_cat.svg",
+      "sha256": "8b3dc19d080d0e4924b009bbd3288d2fb843f823dbfa33d5de9f859ee9a6e529",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/pet_dog.svg",
+      "sha256": "0f5890ded094013646ec11b71f3482721c87025630c01d7b5cfe1b5bec5dd048",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/pet_fox.svg",
+      "sha256": "97061145aa0ce60b94728f95fdadaa3f15fba3a0082e2364ddcdf73bb8fbf40a",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/pet_panda.svg",
+      "sha256": "4640406ef2bde74098c8962abd23065c36d6f5760f507a252a18326a9cab15cf",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/pet_rabbit.svg",
+      "sha256": "c004ff8117417ac636d2684634c85b72591981ec8ac1e82f61750161a4452c50",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_cactus_0.svg",
+      "sha256": "2efbbcdc0e04618a896c48d17a8dd20729d132706ea181575575667f9fa2dc43",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_cactus_1.svg",
+      "sha256": "005ed9900508214cb80484eaa9e8e852ae7e7abef1fcb0d9f20e74d4e1f04a30",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_cactus_2.svg",
+      "sha256": "53785e5583ca415508488b9faf8186f68b41fe01816892d761dffbb54fa02d92",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_cactus_3.svg",
+      "sha256": "01294d442347fe94e44a8c9eaf42cdaaf9db8cd1997699693eec2ad0c96b38ea",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_ginkgo_0.svg",
+      "sha256": "a3ce41ff08bb17e0e5876b01fd8d704d576e1ebe60babb3e8ee681f42ecea0d9",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_ginkgo_1.svg",
+      "sha256": "5e6ac60381b72039e8c779955aaba94e171fbb0b7f9969b7d283dac553ae06fb",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_ginkgo_2.svg",
+      "sha256": "a274ad7f516571f9400e5210a52697cc3d9a4ca843f2f6c63d444f70e173220b",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_ginkgo_3.svg",
+      "sha256": "c68a76f6a1547cc905e129a6c87076b608e927c4890ae16791bf91be34cdafaa",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_monstera_0.svg",
+      "sha256": "be6a5845b0d3ff18d19d862a7a30a344c9b6da7d583d3b9db5854f2f4ca1de7d",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_monstera_1.svg",
+      "sha256": "802aa8c8d28349b84721b32edc272a625a7768860769eb5af395fcfddad8ea32",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_monstera_2.svg",
+      "sha256": "55194b424bad36a66cd64ad8064122a9f62b54aaf7cc1e8d9b174654b8b0a7a4",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_monstera_3.svg",
+      "sha256": "bdb7c2a7161ccd081fc4d957258dc0d568e1c6ce9c20903c2e9dfd3eb5f92dde",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_sunflower_0.svg",
+      "sha256": "be6a5845b0d3ff18d19d862a7a30a344c9b6da7d583d3b9db5854f2f4ca1de7d",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_sunflower_1.svg",
+      "sha256": "802aa8c8d28349b84721b32edc272a625a7768860769eb5af395fcfddad8ea32",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_sunflower_2.svg",
+      "sha256": "80fde7698cb8d19479d907ac2ce315a3d383beaca646c5abaac18ac12cd12274",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    },
+    {
+      "file": "entry/src/main/resources/base/media/plant_sunflower_3.svg",
+      "sha256": "c4d934d076f64d9c4914a8342ba5ddf393a8aaeaf9d696e2e969841ba025fe6d",
+      "source": "Original project-authored SVG illustration; not extracted from the reference APK."
+    }
+  ],
+  "referenceApkUsage": "Read-only functional and field/endpoint research; no source, UI or bundled assets copied."
+}

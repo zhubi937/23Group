@@ -1,0 +1,67 @@
+{
+  "version": "0.11.0",
+  "versionCode": 1100,
+  "date": "2026-11-29",
+  "bundleName": "com.jietuchengshi.app",
+  "base": "W10 cumulative source plus v0.10.1 cream planner UI; W11 native campus synchronization and lifestyle expansion.",
+  "automatedChecks": {
+    "passed": 136,
+    "previous": 109,
+    "w11": 27,
+    "command": "scripts/test.ps1 -DevEcoHome <DevEco Studio>"
+  },
+  "build": {
+    "result": "passed",
+    "sdk": "26.0.0",
+    "architectures": {
+      "arm64-v8a": 183,
+      "x86_64": 62
+    },
+    "signingConfigurations": [],
+    "unsignedHapSha256": "a1f30440ab183d955976175938502581eaeb3a635d0fa2f5a0f85079d7191fd8"
+  },
+  "deviceAcceptance": {
+    "device": "Mate 90 Pro emulator",
+    "api": 26,
+    "package": "com.jietuchengshi.w11qa",
+    "data": "Existing user-authorized official campus session; private data and screenshots excluded from deliverable.",
+    "observedCounts": {
+      "rawCourseRows": 16,
+      "exams": 1,
+      "lmsTodos": 3,
+      "semesterOptions": 73
+    },
+    "checks": [
+      "Native campus tabs and profile render",
+      "Official current semester and week 11 selected",
+      "First Monday 2026-09-14 derived from school welcome metadata",
+      "Course detail shows actual date and clock time",
+      "Exam details populate local agenda editor and save",
+      "Repeated course import reports zero additions",
+      "150 mL records and awards one dew",
+      "Fox selection and play updates bond and consumes one treat",
+      "Manual watering and sunlight update plant growth and feedback",
+      "Per-species state survives application restart"
+    ],
+    "waterRecordCheck": "Saved 250 mL through the native date/time sheet, 30-day total changed 150 to 400 mL, undo returned total to 150 mL.",
+    "methods": [
+      "HDC install/start",
+      "Native uitest layout and input",
+      "Local screenshot inspection"
+    ],
+    "notPerformed": [
+      "No new manual password entry in this phase: existing authenticated session reused",
+      "No packet-loss or exhaustive offline network testing",
+      "No frame-rate measurement",
+      "No Mate 80 Pro installation or actual notification delivery test"
+    ]
+  },
+  "limits": [
+    "Current-account campus response verified; other roles/colleges/terms may need adaptation",
+    "LMS todo endpoint does not supply complete assignment descriptions or reliable submission proof",
+    "Official seasonal clocks limited to verified campuses and dates; exceptional teaching calendar limited to 2026-2027-1",
+    "Reminder registration and renewal implemented; device delivery remains to verify",
+    "No model retraining in W11; synthetic model metrics are not real screenshot OCR accuracy"
+  ],
+  "privacy": "No credentials, cookies, signing material, account databases, personal screenshots or device logs in archive."
+}
