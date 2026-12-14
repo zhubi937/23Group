@@ -1,0 +1,102 @@
+{
+  "version": "0.12.2",
+  "versionCode": 1202,
+  "date": "2026-12-02",
+  "checks": 148,
+  "build": "success",
+  "abis": [
+    "arm64-v8a",
+    "x86_64"
+  ],
+  "signed": false,
+  "installedOnEmulator": "0.12.2 / 1202",
+  "deviceAcceptance": "partial: real LMS read-only sync, local empty-field enrichment, pending homework visible on non-deadline dates; retained v0.12.0 baseline UI checks",
+  "campusSample": {
+    "assignments": 75,
+    "submissionKnown": 75,
+    "submitted": 71,
+    "pending": 4,
+    "startDatePresent": 36,
+    "bodyPresent": 72,
+    "explicitPublishedDatePresent": 0
+  },
+  "assignmentFieldModelRetrained": true,
+  "ocrModelRetrained": false,
+  "assignmentModelEvaluation": {
+    "labels": [
+      "发布",
+      "开始",
+      "截止",
+      "内容",
+      "其他"
+    ],
+    "model": {
+      "trainExamples": 3000,
+      "testExamples": 600,
+      "accuracy": 0.89,
+      "macroF1": 0.8845339751164676,
+      "perClassF1": {
+        "发布": 0.9702127659574468,
+        "开始": 0.7894736842105263,
+        "截止": 0.6629834254143646,
+        "内容": 1.0,
+        "其他": 1.0
+      },
+      "confusionMatrix": [
+        [
+          114,
+          5,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          120,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          59,
+          60,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          120,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          120
+        ]
+      ]
+    },
+    "epochs": 30,
+    "seconds": 0.67,
+    "data": "Original synthetic examples; train and holdout wording templates differ. No school account data.",
+    "limitation": "Synthetic holdout only; no claim about real OCR/campus accuracy. Missing source fields cannot be reconstructed by a model.",
+    "sha256": "a4298cad523ea3232462389baf341bedaffad8702fa25d87e6914a9c460f25c6"
+  },
+  "remainingDeviceChecks": [
+    "full OCR import",
+    "system reminder delivery",
+    "frame rate",
+    "physical Mate 80 Pro"
+  ],
+  "regressionNote": "148 checks passed for 0.12.1; 0.12.2 only changes splash timing and version, verified by build and emulator cold start.",
+  "splashAcceptance": {
+    "holdAfterInitializationMs": 3000,
+    "fadeMs": 400,
+    "visibleAt2Seconds": true,
+    "homeShownAfterwards": true
+  }
+}
