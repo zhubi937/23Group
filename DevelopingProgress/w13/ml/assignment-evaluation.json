@@ -1,0 +1,64 @@
+{
+  "labels": [
+    "发布",
+    "开始",
+    "截止",
+    "内容",
+    "其他"
+  ],
+  "model": {
+    "trainExamples": 3000,
+    "testExamples": 600,
+    "accuracy": 0.89,
+    "macroF1": 0.8845339751164676,
+    "perClassF1": {
+      "发布": 0.9702127659574468,
+      "开始": 0.7894736842105263,
+      "截止": 0.6629834254143646,
+      "内容": 1.0,
+      "其他": 1.0
+    },
+    "confusionMatrix": [
+      [
+        114,
+        5,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        120,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        59,
+        60,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        120,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        120
+      ]
+    ]
+  },
+  "epochs": 30,
+  "seconds": 0.67,
+  "data": "Original synthetic examples; train and holdout wording templates differ. No school account data.",
+  "limitation": "Synthetic holdout only; no claim about real OCR/campus accuracy. Missing source fields cannot be reconstructed by a model.",
+  "sha256": "a4298cad523ea3232462389baf341bedaffad8702fa25d87e6914a9c460f25c6"
+}

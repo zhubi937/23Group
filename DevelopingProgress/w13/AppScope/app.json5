@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.jietuchengshi.app",
+    "vendor": "第23组",
+    "versionCode": 1208,
+    "versionName": "0.12.8",
+    "icon": "$media:app_icon_store",
+    "label": "$string:app_name"
+  }
+}

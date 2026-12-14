@@ -1,0 +1,24 @@
+{
+  "version": "0.12.8",
+  "versionCode": 1208,
+  "bundleName": "com.jietuchengshi.app",
+  "automatedChecks": {
+    "passed": 154,
+    "command": "scripts/test.ps1"
+  },
+  "build": {
+    "arm64-v8a": "Release APP built unsigned",
+    "x86_64": "Emulator build verified"
+  },
+  "deviceAcceptance": {
+    "checks": [
+      "Shared campus connection entry",
+      "Local demo login and automatic return",
+      "Sample assignment opened in import editor"
+    ],
+    "pending": [
+      "End-to-end authentication and sync with a real campus account in 0.12.8",
+      "Physical-device permissions, reminders and local-data deletion"
+    ]
+  }
+}

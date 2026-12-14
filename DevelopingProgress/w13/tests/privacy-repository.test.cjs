@@ -1,0 +1,38 @@
+const fs=require('node:fs'),path=require('node:path'),Module=require('node:module'),assert=require('node:assert/strict');
+const ts=require(path.join(process.env.DEVECO_HOME,'tools/hvigor/hvigor/node_modules/typescript'));
+for(const ext of ['.ts','.ets'])require.extensions[ext]=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,f);
+const {DatabaseSync}=require('node:sqlite'),sql=new DatabaseSync(':memory:');
+class Rows{constructor(rows){this.rows=rows;this.index=-1}goToNextRow(){return ++this.index<this.rows.length}goToFirstRow(){this.index=0;return this.rows.length>0}getString(i){return Object.values(this.rows[this.index])[i]}close(){}}
+const db={version:2,executeSql:async(s,a=[])=>sql.prepare(s).run(...a),querySql:async(s,a=[])=>new Rows(sql.prepare(s).all(...a))};
+const original=Module._load;Module._load=function(id,p,m){if(id==='@kit.ArkData')return{relationalStore:{SecurityLevel:{S1:1},getRdbStore:async()=>db}};return original.call(this,id,p,m)};
+const {Repository}=require('../entry/src/main/ets/data/Repository.ets');Module._load=original;
+const {DEMO_OWNER,DEMO_USER,acceptsDemoLogin,refreshDemoCache}=require('../entry/src/main/ets/domain/CampusDemo.ts');
+const {CampusCache,mergeCampusBatch}=require('../entry/src/main/ets/domain/CampusSync.ts');
+(async()=>{
+ const r=new Repository();await r.open({});assert.equal(await r.hasCalendarReminders(),false);
+ sql.prepare('INSERT INTO tasks VALUES(?,?)').run('foreign',JSON.stringify({ownerId:'xjtu:synthetic',status:'已删除',reminderId:-12}));
+ assert.equal(await r.hasCalendarReminders(),true);sql.exec('DELETE FROM tasks');
+ sql.prepare('INSERT INTO account_data VALUES(?,?)').run('xjtu:synthetic|fun',JSON.stringify({waterReminderIds:[-18]}));
+ assert.equal(await r.hasCalendarReminders(),true);sql.exec('DELETE FROM account_data');
+ sql.prepare('INSERT INTO account_data VALUES(?,?)').run('guest|testReminder','-20');assert.equal(await r.hasCalendarReminders(),true);
+ sql.exec('DELETE FROM account_data');sql.prepare('INSERT INTO account_data VALUES(?,?)').run('guest|fun',JSON.stringify({waterReminderIds:[7,-1]}));
+ assert.equal(await r.hasCalendarReminders(),false);
+ console.log('PASS reset discovers calendar references across accounts, deleted tasks, water and test reminders');
+ assert.equal(acceptsDemoLogin(DEMO_USER,'incorrect'),false);
+ assert.equal(acceptsDemoLogin(DEMO_USER,'Demo125!'),true);
+ const realOwner='xjtu:'+DEMO_USER;
+ r.setOwner(realOwner);
+ await r.writeValue('campus11','existing school data');
+ r.setOwner(DEMO_OWNER);
+ assert.equal(await r.readValue('campus11'),'');
+ const demo=refreshDemoCache(new CampusCache());
+ assert.equal(demo.owner,DEMO_OWNER);
+ assert.equal(demo.assignments.length,1);
+ assert.equal(demo.exams.length,1);
+ await r.writeValue('campus11',JSON.stringify(demo));
+ r.setOwner(realOwner);
+ assert.equal(await r.readValue('campus11'),'existing school data');
+ assert.throws(()=>refreshDemoCache(Object.assign(new CampusCache(),{owner:realOwner})),/演示数据不能写入/);
+ assert.throws(()=>mergeCampusBatch(demo,{person:{studentId:DEMO_USER}},realOwner),/校园缓存账号不匹配/);
+ console.log('PASS local demo credentials and cache remain separate from the same-named real campus account');
+})().catch(e=>{console.error(e);process.exitCode=1});
